@@ -19,11 +19,12 @@ import {
   starbucks,
   tesla,
   shopify,
-  carrent,
   jobit,
   tripguide,
   threejs,
 } from "../assets";
+
+import faunaworld from "../assets/faunaworld.png";
 
 export const navLinks = [
   {
@@ -116,55 +117,55 @@ const technologies = [
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
+    title: "Frontend Developer",
+    company_name: "Fauna World",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "2026 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developing modern and responsive zoo booking websites.",
+      "Creating interactive user interfaces using React.js.",
+      "Implementing online ticket booking systems.",
+      "Optimizing website performance and user experience.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
+    title: "UI/UX Designer",
+    company_name: "Wildlife Studio",
     icon: tesla,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "2024 - 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Designing clean and modern website interfaces.",
+      "Creating responsive layouts for mobile and desktop.",
+      "Collaborating with developers for better user experience.",
+      "Improving accessibility and visual consistency.",
     ],
   },
   {
     title: "Web Developer",
-    company_name: "Shopify",
+    company_name: "Nature Park",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "2024 - 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Building booking and reservation systems.",
+      "Integrating frontend with backend APIs.",
+      "Developing responsive landing pages.",
+      "Maintaining website functionality and security.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
+    title: "Full Stack Developer",
+    company_name: "Zoo Explorer",
     icon: meta,
     iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    date: "2024 - 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developing full-stack web applications.",
+      "Managing databases and backend systems.",
+      "Creating interactive dashboards and admin panels.",
+      "Deploying and maintaining production websites.",
     ],
   },
 ];
@@ -172,42 +173,42 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
+      "The website design is modern, interactive, and very user-friendly.",
+    name: "Sarah Johnson",
+    designation: "Manager",
+    company: "Wildlife Park",
     image: "https://randomuser.me/api/portraits/women/4.jpg",
   },
   {
     testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
+      "A very talented developer who creates amazing user experiences.",
+    name: "Michael Brown",
+    designation: "CEO",
+    company: "Nature World",
     image: "https://randomuser.me/api/portraits/men/5.jpg",
   },
   {
     testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
+      "The online booking system works perfectly and looks fantastic.",
     name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
+    designation: "Director",
+    company: "Zoo Adventure",
     image: "https://randomuser.me/api/portraits/women/6.jpg",
   },
 ];
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Fauna World",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Web-based zoo platform that allows visitors to explore animals, book tickets online, and reserve zoo experiences easily, providing a fun and convenient way to enjoy wildlife attractions.",
     tags: [
       {
-        name: "react",
+        name: "laravel",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "javascript",
         color: "green-text-gradient",
       },
       {
@@ -215,8 +216,8 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: faunaworld,
+    source_code_link: "http://faunaworld.rpl43jkt.my.id",
   },
   {
     name: "Job IT",
