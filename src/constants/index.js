@@ -19,12 +19,12 @@ import {
   starbucks,
   tesla,
   shopify,
-  jobit,
-  tripguide,
   threejs,
 } from "../assets";
 
 import faunaworld from "../assets/faunaworld.png";
+import hallopets from "../assets/hallopets.png";
+import tripguide from "../assets/absensiguru.png";
 
 export const navLinks = [
   {
@@ -47,7 +47,7 @@ const services = [
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "React Developer",
     icon: mobile,
   },
   {
@@ -55,7 +55,7 @@ const services = [
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "UI/UX Designer",
     icon: creator,
   },
 ];
@@ -74,16 +74,8 @@ const technologies = [
     icon: javascript,
   },
   {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
     name: "React JS",
     icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
   },
   {
     name: "Tailwind CSS",
@@ -94,24 +86,16 @@ const technologies = [
     icon: nodejs,
   },
   {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
     name: "Three JS",
     icon: threejs,
   },
   {
-    name: "git",
+    name: "Git",
     icon: git,
   },
   {
-    name: "figma",
+    name: "Figma",
     icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
   },
 ];
 
@@ -121,9 +105,9 @@ const experiences = [
     company_name: "Fauna World",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "2026 - Present",
+    date: "2025 - Present",
     points: [
-      "Developing modern and responsive zoo booking websites.",
+      "Developing modern and responsive zoo websites.",
       "Creating interactive user interfaces using React.js.",
       "Implementing online ticket booking systems.",
       "Optimizing website performance and user experience.",
@@ -220,47 +204,53 @@ const projects = [
     source_code_link: "http://faunaworld.rpl43jkt.my.id",
   },
   {
-    name: "Job IT",
+    name: "Hallo Pets",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Web application for a pet shop that allows users to browse and purchase pets, view detailed information about each animal, and choose pets based on their preferences such as type, age, breed, and availability.",
     tags: [
       {
-        name: "react",
+        name: "laravel",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "javascript",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "tailwind",
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
-    source_code_link: "https://github.com/",
+    image: hallopets,
+    source_code_link: "http://hallopets.rpl43jkt.my.id",
   },
   {
-    name: "Trip Guide",
+    name: "Absensi Guru",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Web-based teacher journal application that allows teachers to input daily teaching journals, record student attendance individually, manage class activity reports, and generate ready-to-print PDF reports for submission to the school principal, with all features fully functional and user-friendly.",
     tags: [
       {
-        name: "nextjs",
+        name: "laravel",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "javascript",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "tailwind",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
+    image: absensiguru,
     source_code_link: "https://github.com/",
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export {
+  services,
+  technologies,
+  experiences,
+  testimonials,
+  projects,
+};
