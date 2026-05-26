@@ -24,7 +24,7 @@ import {
 
 import faunaworld from "../assets/faunaworld.png";
 import hallopets from "../assets/hallopets.png";
-import tripguide from "../assets/absensiguru.png";
+import absensiguru from "../assets/absensiguru.png";
 
 export const navLinks = [
   {
@@ -74,8 +74,16 @@ const technologies = [
     icon: javascript,
   },
   {
+    name: "TypeScript",
+    icon: typescript,
+  },
+  {
     name: "React JS",
     icon: reactjs,
+  },
+  {
+    name: "Redux Toolkit",
+    icon: redux,
   },
   {
     name: "Tailwind CSS",
@@ -84,6 +92,10 @@ const technologies = [
   {
     name: "Node JS",
     icon: nodejs,
+  },
+  {
+    name: "MongoDB",
+    icon: mongodb,
   },
   {
     name: "Three JS",
@@ -96,6 +108,10 @@ const technologies = [
   {
     name: "Figma",
     icon: figma,
+  },
+  {
+    name: "Docker",
+    icon: docker,
   },
 ];
 
